@@ -330,5 +330,18 @@ namespace CapaPresentacion
             }
 
         }
+        private void btnNuevoProducto_Click(object sender, EventArgs e)
+        {
+            using (var modal = new mdNuevoProducto())
+            {
+                if (modal.ShowDialog() == DialogResult.OK && modal.ProductoCreado != null)
+                {
+                    txtidproducto.Text = modal.ProductoCreado.IdProducto.ToString();
+                    txtcodproducto.Text = modal.ProductoCreado.Codigo;
+                    txtproducto.Text = modal.ProductoCreado.Nombre;
+                    txtpreciocompra.Select();
+                }
+            }
+        }
     }
 }

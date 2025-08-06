@@ -270,5 +270,60 @@ namespace CapaPresentacion
         {
             Limpiar();
         }
+
+        private void cboestado_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void cborol_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblEstado_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblRol_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtconfirmarclave_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblConfirmarContraseña_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtclave_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblContraseña_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtcorreo_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblCorreo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtnombrecompleto_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
